@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="card">
+    <div class="card-header">
+        Личный кабинет
+    </div>
+    <div class="card-body">
+        <h5 class="card-title">Привет, {{ user.username }}!</h5>
+        <p class="card-text">Это ваша защищенная страница профиля.</p>
+        <ul class="list-group list-group-flush">
+            <li class="list-group-item"><strong>Email:</strong> {{ user.email }}</li>
+            <li class="list-group-item"><strong>ID пользователя:</strong> {{ user.id }}</li>
+            <li class="list-group-item"><strong>Дата регистрации:</strong> {{ user.created_at.strftime('%Y-%m-%d %H:%M') }}</li>
+        </ul>
+    </div>
+</div>
+{% endblock %}
